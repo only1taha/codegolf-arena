@@ -1,0 +1,12 @@
+{
+  "name": "fizzbuzz-sum",
+  "tagline": "Sum of multiples of 3 or 5 below n",
+  "difficulty": "medium",
+  "prompt": "Write a function solve(n) that returns the sum of all multiples of 3 or 5 below n.",
+  "byteLimit": 120,
+  "tests": [
+    { "input": 10, "expected": 23 },
+    { "input": 1, "expected": 0 },
+    { "input": 20, "expected": 78 }
+  ]
+}

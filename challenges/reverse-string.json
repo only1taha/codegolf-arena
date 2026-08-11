@@ -1,0 +1,13 @@
+{
+  "name": "reverse-string",
+  "tagline": "Reverse a string",
+  "difficulty": "easy",
+  "prompt": "Write a function solve(s) that returns the string s reversed.",
+  "byteLimit": 80,
+  "tests": [
+    { "input": "hello", "expected": "olleh" },
+    { "input": "", "expected": "" },
+    { "input": "a", "expected": "a" },
+    { "input": "racecar", "expected": "racecar" }
+  ]
+}

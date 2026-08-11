@@ -1,0 +1,13 @@
+{
+  "name": "double-it",
+  "tagline": "Double a number",
+  "difficulty": "easy",
+  "prompt": "Write a function solve(n) that returns n doubled.",
+  "byteLimit": 60,
+  "tests": [
+    { "input": 1, "expected": 2 },
+    { "input": 0, "expected": 0 },
+    { "input": -3, "expected": -6 },
+    { "input": 21, "expected": 42 }
+  ]
+}

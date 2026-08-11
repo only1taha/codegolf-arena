@@ -1,0 +1,26 @@
+{
+  "name": "codegolf-arena",
+  "version": "1.0.0",
+  "description": "A platform for hosting and solving code golf challenges in the terminal",
+  "main": "src/codegolf.js",
+  "bin": {
+    "codegolf": "src/codegolf.js"
+  },
+  "scripts": {
+    "start": "node src/codegolf.js",
+    "test": "node test/test.js",
+    "tracker": "node src/progress-tracker.js",
+    "roadmap": "node src/progress-tracker.js roadmap"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "code-golf",
+    "challenges",
+    "terminal",
+    "codegolf-arena"
+  ]
+}
